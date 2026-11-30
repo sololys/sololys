@@ -1,13 +1,13 @@
 # Marius Egerhei Torjusen
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--0431--6637-333333?style=flat-square)](https://orcid.org/0009-0006-0431-6637)
-[![Zenodo](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24628735-4a5568?style=flat-square)](https://doi.org/10.5281/zenodo.24628735)
-[![License](https://img.shields.io/badge/License-MIT%20%2F%20CC--BY--ND--4.0-2d3748?style=flat-square)](NOTICE)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--0431--6637-161b22?style=flat-square&labelColor=0d1117)](https://orcid.org/0009-0006-0431-6637)
+[![Zenodo](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24628735-238636?style=flat-square&labelColor=0d1117)](https://doi.org/10.5281/zenodo.24628735)
+[![License](https://img.shields.io/badge/License-MIT%20%2F%20CC--BY--ND--4.0-161b22?style=flat-square&labelColor=0d1117)](NOTICE)
 
 Independent systems builder in Risør, Norway.  
 I design deterministic software and hardware gates that keep cheap, reversible computation (`0.00 V DC`) strictly separated from irreversible physical, financial, and legal action (`5.00 V DC`).
 
-![sololys (0,0) Constellation Gateway](assets/sololys-gateway.svg)
+![Consequence Gate Pipeline](assets/sololys-gateway.svg)
 
 ---
 

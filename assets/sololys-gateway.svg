@@ -1,61 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 284" role="img" aria-labelledby="title desc">
-  <title id="title">sololys — (0,0) Architectural Gateway</title>
-  <desc id="desc">Three-stage consequence boundary: reversible candidate space at 0.00 V DC, exact zero-float admissibility sluice across a galvanic air gap, and externally witnessed realization at 5.00 V DC.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 124" role="img" aria-labelledby="title desc">
+  <title id="title">Consequence Gate Pipeline (0.00 V DC to 5.00 V DC)</title>
+  <desc id="desc">Minimal dark terminal schematic showing candidate space at 0.00 V DC, zero-float consequence gate with physical air gap, and witnessed state at 5.00 V DC.</desc>
 
-  <!-- Mineral Linen Ground (#e6e1d6) & Hairline Architectural Frame -->
-  <rect width="1080" height="284" rx="4" fill="#e6e1d6"/>
-  <rect x="10" y="10" width="1060" height="264" rx="2" fill="none" stroke="#bdb5a6" stroke-width="1.2"/>
+  <!-- GitHub Dark Native Canvas (#0d1117) & Hairline Code-Block Border (#30363d) -->
+  <rect width="1080" height="124" rx="6" fill="#0d1117"/>
+  <rect x="0.75" y="0.75" width="1078.5" height="122.5" rx="5.5" fill="none" stroke="#30363d" stroke-width="1.2"/>
 
-  <!-- Top Header Strip -->
-  <text x="36" y="38" font-family="'DejaVu Serif', Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" fill="#1c1e21" letter-spacing="0.8">SOLOLYS  ·  (0,0) CONSTELLATION GATEWAY</text>
-  <text x="1044" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#4a5568" letter-spacing="0.5">GENERATION  !=  AUTHORIZATION  !=  CONSEQUENCE</text>
-  <line x1="36" y1="50" x2="1044" y2="50" stroke="#c4bdb0" stroke-width="1"/>
+  <!-- ==================== NODE 1: CANDIDATE SPACE (NP) ==================== -->
+  <rect x="24" y="20" width="292" height="84" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="42" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#7ee787">Phi :: candidate_space (NP)</text>
+  <text x="42" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">reversible search · 0.00 V DC</text>
+  <text x="42" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#3fb950">authority = NONE</text>
 
-  <!-- ==================== COLUMN 1: CANDIDATE SPACE (NP) ==================== -->
-  <rect x="36" y="68" width="300" height="162" rx="2" fill="#efeae0" stroke="#c4bdb0" stroke-width="1.2"/>
-  <text x="56" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#5a6270" letter-spacing="0.8">01 · CANDIDATE SPACE (NP)</text>
-  <text x="56" y="122" font-family="'DejaVu Serif', Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#1c1e21">Reversible Search</text>
-  <text x="56" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#3b4252">Models, drafts &amp; simulations</text>
-  <text x="56" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#3b4252">Zero physical authority</text>
-  <line x1="56" y1="190" x2="316" y2="190" stroke="#d5cfc2" stroke-width="1"/>
-  <text x="56" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#4a5568">ΔQ = 0   ·   0.00 V DC</text>
+  <!-- Connector 1 -> 2 (Pi_K) -->
+  <text x="355" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#7ee787">Pi_K</text>
+  <line x1="324" y1="62" x2="380" y2="62" stroke="#3fb950" stroke-width="1.5"/>
+  <polygon points="386,62 378,58 378,66" fill="#3fb950"/>
+  <text x="355" y="79" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e">0 float</text>
 
-  <!-- Connector 1 -> 2 (Π_K) -->
-  <text x="360" y="138" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4a5568">Π_K</text>
-  <line x1="342" y1="149" x2="374" y2="149" stroke="#3b4252" stroke-width="1.6"/>
-  <polygon points="380,149 372,144.5 372,153.5" fill="#3b4252"/>
-
-  <!-- ==================== COLUMN 2: CONSEQUENCE SLUICE (Ω) ==================== -->
-  <rect x="384" y="68" width="312" height="162" rx="2" fill="#f5f2eb" stroke="#7d7567" stroke-width="1.5"/>
-  <text x="404" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#9e4f36" letter-spacing="0.8">02 · CONSEQUENCE SLUICE (Ω)</text>
-  <text x="404" y="122" font-family="'DejaVu Serif', Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#1c1e21">Exact Admissibility</text>
-  <text x="404" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#3b4252">0 float · integer &amp; Q checks</text>
-  <text x="404" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#3b4252">KILL &gt; HOLD &gt; OPEN (fail-closed)</text>
-  <line x1="404" y1="190" x2="676" y2="190" stroke="#d5cfc2" stroke-width="1"/>
-  <!-- Engraved Open Dry-Contact Symbol (5 mm Air Gap) -->
-  <line x1="404" y1="208" x2="432" y2="208" stroke="#1c1e21" stroke-width="1.8"/>
-  <circle cx="435" cy="208" r="3" fill="#f5f2eb" stroke="#1c1e21" stroke-width="1.6"/>
-  <line x1="438" y1="206" x2="458" y2="196" stroke="#9e4f36" stroke-width="1.8"/>
-  <circle cx="463" cy="208" r="3" fill="#f5f2eb" stroke="#1c1e21" stroke-width="1.6"/>
-  <line x1="466" y1="208" x2="492" y2="208" stroke="#1c1e21" stroke-width="1.8"/>
-  <text x="504" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#9e4f36">0.00 V AIR GAP</text>
+  <!-- ==================== NODE 2: CONSEQUENCE GATE (OMEGA) ==================== -->
+  <rect x="394" y="20" width="292" height="84" rx="4" fill="#161b22" stroke="#2ea043" stroke-width="1.1" stroke-opacity="0.65"/>
+  <text x="412" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#7ee787">Omega :: consequence_gate</text>
+  <text x="412" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">KILL (0x00) &gt; HOLD (0x3C) &gt; OPEN</text>
+  <!-- Open Dry-Contact Vector Symbol (0.00 V Air Gap) -->
+  <line x1="412" y1="84" x2="434" y2="84" stroke="#3fb950" stroke-width="1.5"/>
+  <circle cx="437" cy="84" r="2.5" fill="#161b22" stroke="#3fb950" stroke-width="1.4"/>
+  <line x1="439.5" y1="82.5" x2="456" y2="74" stroke="#7ee787" stroke-width="1.5"/>
+  <circle cx="460" cy="84" r="2.5" fill="#161b22" stroke="#3fb950" stroke-width="1.4"/>
+  <line x1="462.5" y1="84" x2="484" y2="84" stroke="#3fb950" stroke-width="1.5"/>
+  <text x="494" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#3fb950">0.00 V air gap</text>
 
   <!-- Connector 2 -> 3 (W_ext) -->
-  <text x="720" y="138" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#2c4c3e">W_ext</text>
-  <line x1="702" y1="149" x2="734" y2="149" stroke="#2c4c3e" stroke-width="1.6"/>
-  <polygon points="740,149 732,144.5 732,153.5" fill="#2c4c3e"/>
+  <text x="725" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#7ee787">W_ext</text>
+  <line x1="694" y1="62" x2="750" y2="62" stroke="#3fb950" stroke-width="1.5"/>
+  <polygon points="756,62 748,58 748,66" fill="#3fb950"/>
+  <text x="725" y="79" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e">witness</text>
 
-  <!-- ==================== COLUMN 3: REALIZED CONSEQUENCE (P) ==================== -->
-  <rect x="744" y="68" width="300" height="162" rx="2" fill="#efeae0" stroke="#2c4c3e" stroke-width="1.4"/>
-  <text x="764" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#2c4c3e" letter-spacing="0.8">03 · REALIZED STATE (P)</text>
-  <text x="764" y="122" font-family="'DejaVu Serif', Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#1c1e21">Witnessed Action</text>
-  <text x="764" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#3b4252">Explicit human witness (W_ext)</text>
-  <text x="764" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#3b4252">Append-only SHA-256 ledger</text>
-  <line x1="764" y1="190" x2="1024" y2="190" stroke="#d5cfc2" stroke-width="1"/>
-  <text x="764" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#2c4c3e">5.00 V DC   ·   SEALED</text>
-
-  <!-- Footer Spine Bar -->
-  <line x1="36" y1="244" x2="1044" y2="244" stroke="#c4bdb0" stroke-width="1"/>
-  <text x="36" y="263" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#4a5568">1 · Word   -&gt;   2 · Draft   -&gt;   3 · Rule   -&gt;   4 · Gate   -&gt;   5 · Seal</text>
-  <text x="1044" y="263" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#5a6270">INSPIRED_BY != IMPLEMENTS != PROVES</text>
+  <!-- ==================== NODE 3: REALIZED STATE (P) ==================== -->
+  <rect x="764" y="20" width="292" height="84" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="782" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#7ee787">P :: realized_consequence</text>
+  <text x="782" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">5.00 V DC · append-only SHA-256</text>
+  <text x="782" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#3fb950">L1 / L1.5 != PROVES</text>
 </svg>
