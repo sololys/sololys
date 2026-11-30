@@ -1,88 +1,66 @@
-# Marius Egerhei Torjusen (`sololys`)
+# Marius Egerhei Torjusen
 
-Self-taught systems builder in Risør, Norway.
-Everything here explores one practical question: **how to keep cheap, reversible proposals in software separate from actions that cannot be undone**, using small fail-closed gates (`OPEN`, `HOLD`, `KILL` — defaulting to `0 V` / stop on doubt).
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--0431--6637-333333?style=flat-square)](https://orcid.org/0009-0006-0431-6637)
+[![Zenodo](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24628735-4a5568?style=flat-square)](https://doi.org/10.5281/zenodo.24628735)
+[![License](https://img.shields.io/badge/License-MIT%20%2F%20CC--BY--ND--4.0-2d3748?style=flat-square)](NOTICE)
+
+Independent systems builder in Risør, Norway.  
+I design deterministic software and hardware gates that keep cheap, reversible computation (`0.00 V DC`) strictly separated from irreversible physical, financial, and legal action (`5.00 V DC`).
+
+![sololys (0,0) Constellation Gateway](assets/sololys-gateway.svg)
 
 ---
 
-## Coordinate System — Five Rooms Around `(0,0)`
+## I. The Five-Stage Spine Around `(0,0)`
 
-This profile sits at `(0,0)` between two axes so essays, working math, formal rules, runnable gates, and provenance checksums stay cleanly separated:
+This profile sits at `(0,0)` as the index across five separated stages, moving from prose and open derivations down to formal contracts, executable gates, and cryptographic provenance seals:
 
-- **Vertical axis (expression):** from human language and legal philosophy down to runnable code and FPGA logic.
-- **Horizontal axis (commitment):** from open working drafts where ideas can fail freely, over to sealed SHA-256 boundaries.
-
-```text
-                     Language, law & why
-                              │
-                       skrivevaerelset
-                              │
-  Open drafts ────────────────┼──────────────── Sealed boundary
-    (notes)                 (0,0)                 (monolitt)
-                              │
-                   epistemic-architectures
-                              │
-                 ky-rox-public-demonstrators
-                              │
-                     Runnable code & RTL
-```
-
-| Stage | Repository | What lives here | Direct Entry |
+| Stage | Repository | Role | Direct Entry |
 | :--- | :--- | :--- | :--- |
-| **1 · Word** | **[`skrivevaerelset`](https://github.com/sololys/skrivevaerelset)** | **Books & essays (Norwegian)** — Long-form prose, philosophy of law, and essays (*Konseptuell Granitt*) | [`03_FERDIGE_BOKER_PDF/`](https://github.com/sololys/skrivevaerelset/tree/main/03_FERDIGE_BOKER_PDF) |
-| **2 · Draft** | **[`epistemic-architectures-notes`](https://github.com/sololys/epistemic-architectures-notes)** | **Working math & counterexamples** — Ongoing derivations, spectral checks, and test scripts in progress | [`notes/`](https://github.com/sololys/epistemic-architectures-notes/tree/main/notes) |
-| **3 · Rule** | **[`epistemic-architectures`](https://github.com/sololys/epistemic-architectures)** | **Specifications & transition rules** — Formal gate contracts, game-theoretic models, and standalone verifiers | [`L1_LAW/`](https://github.com/sololys/epistemic-architectures/tree/main/L1_LAW) · [`L2_GATE/`](https://github.com/sololys/epistemic-architectures/tree/main/L2_GATE) · [`X.01–X.12`](https://github.com/sololys/epistemic-architectures/blob/main/L1_LAW/TWO_TRACK_PROSE_GATE_X01_X12_SPEC.md) |
-| **4 · Gate** | **[`ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators)** | **Runnable code & FPGA gates** — Python (stdlib only) and synthesizable SystemVerilog gate prototypes | [`run_demo.py`](https://github.com/sololys/ky-rox-public-demonstrators/blob/main/run_demo.py) · [`KY v1.5`](https://github.com/sololys/ky-rox-public-demonstrators/blob/main/L1_LAW/KY_SPEC_v1.5.md) · [`205B RTL`](https://github.com/sololys/ky-rox-public-demonstrators/blob/main/L2_GATE/fpga_capsule_frame_205b_decoder.sv) |
-| **5 · Seal** | **[`monolitt`](https://github.com/sololys/monolitt)** | **Project map & checksums** — Overview index and SHA-256 provenance seals across private prototype repos | [`verify_monolith_seals.py`](https://github.com/sololys/monolitt/blob/main/verify_monolith_seals.py) |
-
-### Kernel & Domain Satellites
-
-Constitutional C11/RTL/Python kernel, symplectic 3D phase-space, real-time microkernel, hardware-in-the-loop, molecular, and financial realization gates anchored to the core invariants:
-[`rosetta-omni-codex`](https://github.com/sololys/rosetta-omni-codex) · [`KOSMOS`](https://github.com/sololys/KOSMOS) · [`omega-gate-qnx`](https://github.com/sololys/omega-gate-qnx) · [`RTDRA`](https://github.com/sololys/RTDRA) · [`femos-biomimetic-nitrogenase`](https://github.com/sololys/femos-biomimetic-nitrogenase) · [`ky-rox-finans-gate`](https://github.com/sololys/ky-rox-finans-gate)
+| **1 · Word** | **[`skrivevaerelset`](https://github.com/sololys/skrivevaerelset)** | Books, monographs, and legal-philosophical essays (Norwegian) | [`03_FERDIGE_BOKER_PDF/`](https://github.com/sololys/skrivevaerelset/tree/main/03_FERDIGE_BOKER_PDF) |
+| **2 · Draft** | **[`epistemic-architectures-notes`](https://github.com/sololys/epistemic-architectures-notes)** | Working derivations, counterexamples, and test scripts in progress | [`notes/`](https://github.com/sololys/epistemic-architectures-notes/tree/main/notes) |
+| **3 · Rule** | **[`epistemic-architectures`](https://github.com/sololys/epistemic-architectures)** | Formal gate specifications, transition rules, and standalone verifiers | [`L1_LAW/`](https://github.com/sololys/epistemic-architectures/tree/main/L1_LAW) · [`L2_GATE/`](https://github.com/sololys/epistemic-architectures/tree/main/L2_GATE) |
+| **4 · Gate** | **[`ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators)** | Zero-dependency Python (`stdlib`) and synthesizable `205 B` SystemVerilog RTL gates | [`run_demo.py`](https://github.com/sololys/ky-rox-public-demonstrators/blob/main/run_demo.py) · [`L2_GATE/`](https://github.com/sololys/ky-rox-public-demonstrators/tree/main/L2_GATE) |
+| **5 · Seal** | **[`monolitt`](https://github.com/sololys/monolitt)** | Constellation map and `SHA-256` provenance seals across public and private chambers | [`verify_monolith_seals.py`](https://github.com/sololys/monolitt/blob/main/verify_monolith_seals.py) |
 
 ---
 
-## From Impulse to Seal — The Consequence Circuit
+## II. Systems, Silicon & Formal Kernels
 
-Across the five rooms, proposals travel down a planar vertical spine (`0` wire crossings) governed by three hard boundaries:
+Multi-substrate implementations where every consequence path is verified bit-for-bit (`XOR == 0`) without floating-point arithmetic:
 
-1. **Left flank (`HOLD` in `X < 0` — unfinished work under a dual clock):** Premature closure at `p_art` without candidate trajectories, unfinished load in `D`, or a non-zero residual / occupied zone at `Π_K` returns to `J` with an explicit deficiency receipt (`Δ_K ≠ ∅`). No return bypasses the clock: stalling past `τ_max` escalates authority (`P_int -> P_ext`) without auto-opening.
-2. **Right flank (`KILL` in `X > 0` — counterfeited currency cut to `0 V`):** Claiming metaphor as proof (`L`, `chmod 444`), leaking side effects out of zero-voltage search (`J`), unpaid paper bookkeeping (`D`), or formal self-authorization (`Π_K`) trips `KILL`.
-3. **Galvanic air gap (`READY :: 0.00 V DC` vs `OPEN :: 5.00 V DC`):** At exact `Δ_K = 0` and `Σ permit ≤ 1`, the formal system `F` stops at `[READY :: 0.00 V DC]` — an exposed dry contact with zero authority. Closing `[OPEN :: 5.00 V DC]` (**5 · Seal**) requires external human witness (`W_ext ∉ F` at `(0,0)`) against an external counter-test, recorded in an append-only `SHA-256 WAL`.
-
-```text
-                                      [u_raw]
-                                         │
-                                         ▼
-                                     (L) Acoustics [chmod 444] ─(metaphor = proof)──► [KILL]
-                                         │
-                                         ▼
-              ┌─(premature closure)─ (A) Vector Lock (p_art)
-              │                          │
-              ▼                          ▼
-[P_ext] ◄─ [HOLD: Δ_K≠∅, τ≤τ_max] ─► (J) Search {γ_i} ──────────(sandbox leak)──────► [KILL]
-(τ > τ_max)   ▲                          │
-              │                          ▼
-              ├─(unfinished load)─── (D) Dance / Load ──────────(paper bookkeeping)─► [KILL]
-              │                          │
-              │                          ▼
-              └─(Δ_K ≠ 0 / zone)──── (Π_K) Gate [Δ_K=0, Σp≤1] ─(self-authorization)─► [KILL]
-                                         │
-                                         ▼
-                                [READY :: 0.00 V DC]
-           (Outermost point in F — exposed dry contact, zero authority)
-═════════════════════════════════ GALVANIC AIR GAP ═════════════════════════════════════════
-                                         │
-                                         ▼  Only via W_ext ∉ F against external counter-test
-                                [OPEN :: 5.00 V DC]
-                (Authorized inscription + SHA-256 WAL in P_COSMOS)
-```
+| Repository | Substrates | Focus | Direct Entry |
+| :--- | :--- | :--- | :--- |
+| **[`carbon-bench`](https://github.com/sololys/carbon-bench)** | `C11 · C++17 · Rust · RTL · AVR · Py` | **23 standalone fracture tests:** arithmetic bugs, overflows, and timing traps caught and welded shut (`iCE40UP5K` STA & benchtop HIL) | [`Makefile`](https://github.com/sololys/carbon-bench/blob/main/Makefile) · [`Cell 23 (512B)`](https://github.com/sololys/carbon-bench/tree/main/23_etor_rawpacket_512b_c11_rust_rtl) |
+| **[`omega-gate-qnx`](https://github.com/sololys/omega-gate-qnx)** | `C11 · QNX 8.0 · SystemVerilog` | Fixed-priority `/dev/omega_gate` resource manager on **QNX Neutrino 8.0** (`x86_64` & `aarch64le`) with `CLOCK_MONOTONIC` deadlines | [`src/`](https://github.com/sololys/omega-gate-qnx/tree/main/src) · [`rtl/`](https://github.com/sololys/omega-gate-qnx/tree/main/rtl) |
+| **[`Brahman.1`](https://github.com/sololys/Brahman.1)** | `C11 · SystemVerilog · Python` | Core realization architecture, $\mathrm{GF}(2^8)$ syndrome checking, canonical schemas, and hardware RTL | [`01_HARDWARE_RTL/`](https://github.com/sololys/Brahman.1/tree/main/01_HARDWARE_RTL) · [`02_ALGEBRA/`](https://github.com/sololys/Brahman.1/tree/main/02_ALGEBRA) |
+| **[`rosetta-omni-codex`](https://github.com/sololys/rosetta-omni-codex)** | `C11 · SystemVerilog · Python` | `OMNI v0.1` formal realization grammar, fail-closed typechecker, and cross-domain structural invariants | [`src/`](https://github.com/sololys/rosetta-omni-codex/tree/main/src) · [`rtl/`](https://github.com/sololys/rosetta-omni-codex/tree/main/rtl) |
+| **[`KOSMOS`](https://github.com/sololys/KOSMOS)** | `C11 · SystemVerilog · Python` | Symplectic 3D `(q, p)` phase-space geometry, discrete de Rham complexes, and pole-safe curvilinear operators | [`CORE/`](https://github.com/sololys/KOSMOS/tree/main/CORE) · [`RTL/`](https://github.com/sololys/KOSMOS/tree/main/RTL) |
+| **[`RTDRA`](https://github.com/sololys/RTDRA)** | `Python · Schemas` | Real-time deterministic routing, exact rational ($\mathbb{Q}$) energy budgets, and `205 B` witness capsules | [`engines/`](https://github.com/sololys/RTDRA/tree/main/engines) · [`tests/`](https://github.com/sololys/RTDRA/tree/main/tests) |
 
 ---
 
-## Run in 10 Seconds (No Dependencies)
+## III. Domain Consequence Gates
 
-All public Python checks use only the Python 3.10+ standard library (no `pip install` needed):
+| Repository | Substrates | Focus | Direct Entry |
+| :--- | :--- | :--- | :--- |
+| **[`gscx-battery-energy-network`](https://github.com/sololys/gscx-battery-energy-network)** | `C11 · SystemVerilog · Python` | Electrochemical storage, nitrogen buffer balances, and `50 Hz` thermal/frequency interlocks | [`c11/`](https://github.com/sololys/gscx-battery-energy-network/tree/main/c11) · [`rtl/`](https://github.com/sololys/gscx-battery-energy-network/tree/main/rtl) |
+| **[`femos-biomimetic-nitrogenase`](https://github.com/sololys/femos-biomimetic-nitrogenase)** | `Python · SystemVerilog` | Biomimetic Fe-Mo-S catalytic stoichiometry, struvite crystallization, and sub-3-bar reactor gates | [`rtl/`](https://github.com/sololys/femos-biomimetic-nitrogenase/tree/main/rtl) · [`PROTOKOLL_FE_MO_S.md`](https://github.com/sololys/femos-biomimetic-nitrogenase/blob/main/PROTOKOLL_FE_MO_S.md) |
+| **[`ky-rox-finans-gate`](https://github.com/sololys/ky-rox-finans-gate)** | `Python` | Exact integer-unit settlement (`0 float`), dual-clock `HOLD` timeouts, and `SHA-256` + `Ed25519` receipts | [`gate_core.py`](https://github.com/sololys/ky-rox-finans-gate/blob/main/gate_core.py) · [`CLAIM_BOUNDARY.md`](https://github.com/sololys/ky-rox-finans-gate/blob/main/CLAIM_BOUNDARY.md) |
+
+---
+
+## Engineering Contract
+
+- **Exact arithmetic (`0 float`):** Consequence gates, thresholds, and clocks use exact integers, fixed-point, or reduced rationals (`fractions.Fraction`), never IEEE-754 floating-point or wall-clock seconds.
+- **Fail-closed actuation (`KILL > HOLD > OPEN`):** `HOLD` is the resting phase space (`0.00 V DC`); `KILL` severs coupling to the control loop (`0.00 V DC`). Elapsed time never auto-authorizes transition to `OPEN` (`5.00 V DC`), which requires passing every boundary check plus an explicit external witness (`W_ext`).
+- **Evidence boundary (`INSPIRED_BY != IMPLEMENTS != PROVES`):** Public repositories deliver deterministic software (`L1`), FPGA synthesis and static timing analysis (`L1.5`), and benchtop hardware-in-the-loop receipts (`L2a`) — not certified field plants. Software `SHA-256` ledgers are append-only hash chains, not physical WORM media.
+
+---
+
+## Verify Locally (Zero External Packages)
+
+Run the standalone Python gate demonstrator (`Python 3.10+` standard library only):
 
 ```bash
 git clone https://github.com/sololys/ky-rox-public-demonstrators.git
@@ -90,11 +68,14 @@ cd ky-rox-public-demonstrators
 python3 run_demo.py
 ```
 
+Or run the full 23-cell multi-substrate fracture suite (`gcc`, `g++`, `rustc`, `iverilog`, `yosys`, `nextpnr-ice40`, `python3`):
+
+```bash
+git clone https://github.com/sololys/carbon-bench.git
+cd carbon-bench
+make verify-all
+```
+
 ---
 
-## Kort på norsk (og ærlig avgrensning)
-
-Jeg er selvlært systemutvikler i Risør. Denne profilen fungerer som nullpunkt `(0,0)` i et enkelt koordinatsystem med fem adskilte arbeidsrom — langs bevegelsen **ordet** ([`skrivevaerelset`](https://github.com/sololys/skrivevaerelset)) → **kladden** ([`epistemic-architectures-notes`](https://github.com/sololys/epistemic-architectures-notes)) → **regelen** ([`epistemic-architectures`](https://github.com/sololys/epistemic-architectures)) → **porten** ([`ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators)) → **seglet** ([`monolitt`](https://github.com/sololys/monolitt)).
-
-- **Avgrensning (`INSPIRED_BY != IMPLEMENTS != PROVES`):** Alt som ligger åpent her er lokale programvareprototyper (`L1`) og syntese-/tidsanalyser for FPGA (`L1.5`), ikke fysiske anlegg i drift. Revisjonslogger på disk er append-only SHA-256 hash-kjeder, ikke fysisk WORM-maskinvare.
-- **Arkiv og lisens:** [ORCID `0009-0006-0431-6637`](https://orcid.org/0009-0006-0431-6637) · [`LICENSE`](LICENSE) · [`NOTICE`](NOTICE)
+[ORCID `0009-0006-0431-6637`](https://orcid.org/0009-0006-0431-6637) · [Zenodo Archive](https://doi.org/10.5281/zenodo.24628735) · [`LICENSE`](LICENSE) · [`NOTICE`](NOTICE) · [`CONTRIBUTING.md`](CONTRIBUTING.md)
