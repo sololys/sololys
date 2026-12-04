@@ -7,7 +7,19 @@
 Independent systems builder in Risør, Norway.  
 I build fixed-point software and hardware interlocks (`0 float`) that keep reversible trial work on the chalkboard (`0.00 V DC`) strictly separated from irreversible physical, financial, and legal action (`5.00 V DC`).
 
-![The Two-Floor Consequence Architecture](assets/fuld-hall-ias-gateway.jpg)
+```text
++------------------------------------------------------------------------+
+|  LOCUS (0,0) : FULD HALL SLATE & FIXED-POINT MACHINE ROOM  (0V -> 5V)  |
++-----------------------------------+------------------------------------+
+|  FLOOR II : UPSTAIRS CHALKBOARD   |  FLOOR I : BASEMENT INTERLOCK      |
+|  State    : HOLD (0x3C - 0.00 V)  |  Arith   : Fixed-point (0 float)   |
+|  Space    : Candidate Phi (NP)    |  Order   : KILL > TRAP > HOLD      |
+|  Mirror   : J(q, p) = (q, -p)     |  Air Gap : 5.0 mm dry contact      |
+|  Power    : u_out = 0 (NONE)      |  Commit  : W_ext + fsync SHA-256   |
++-----------------------------------+------------------------------------+
+|  Parity   : ISO C11 == #![no_std] Rust == IEEE 1800-2012 RTL (XOR==0)  |
++------------------------------------------------------------------------+
+```
 
 ---
 
@@ -15,27 +27,7 @@ I build fixed-point software and hardware interlocks (`0 float`) that keep rever
 
 Around 1950, two floors of the same brick building operated under two distinct rules. Upstairs on a slate chalkboard, a line can be drawn, tested for equilibrium, reversed via $J(q, p) = (q, -p)$, and wiped clean with a felt rag without moving a gram of iron outside the room. Downstairs in the 40-bit machine room, hardware floating-point was deliberately left out: automatic exponent shifting hides rounding drift and scale errors, whereas fixed-point integer registers force every bound, carry bit, and remainder into plain sight before a switch can close.
 
-My work at `(0,0)` follows that same two-floor cut. Candidate search stays upstairs in `HOLD` (`0.00 V DC`), where wild proposals cost only compute cycles and carry zero actuator authority. Crossing onto a live `5.00 V DC` bus (`OPEN`) requires clearing division-free integer calipers (`0 float`), stamping an `fsync` write-ahead witness tape (`SHA-256`), and closing an explicit external witness key (`W_ext`) at `Level 01`.
-
-```text
-+------------------------------------------------------------------------+
-|  LOCUS (0,0) : TWO-FLOOR FIXED-POINT ARCHITECTURE  (0.00 V -> 5.00 V)  |
-+------------------------------------------------------------------------+
-|  FLOOR II : UPSTAIRS SLATE CHALKBOARD  (HOLD 0x3C - 0.00 V DC)         |
-|  Reversible candidate space Phi (NP) | J(q, p) = (q, -p) | u_out = 0   |
-+-----------------------------------+------------------------------------+
-                                    |
-                         [ Pi_K : INTEGER CALIPER ]
-                      Division-free fixed-point bounds
-                                    |
-+-----------------------------------+------------------------------------+
-|  FLOOR I  : BASEMENT MACHINE ROOM  (0 FLOAT - KNIFE-SWITCH & TAPE)     |
-|                                                                        |
-|  Priority : KILL (0x00) > TRAP (0x5A) > HOLD (0x3C) > OPEN (0xA5)      |
-|  Air Gap  : 5.0 mm open contact until W_ext + fsync SHA-256 receipt    |
-|  Substrates: ISO C11 == #![no_std] Rust == IEEE 1800-2012 RTL (XOR==0) |
-+------------------------------------------------------------------------+
-```
+My work at `(0,0)` follows that same two-floor cut. Candidate search stays upstairs in `HOLD` (`0.00 V DC`), where wild proposals cost only compute cycles and carry zero actuator authority. Crossing onto a live `5.00 V DC` bus (`OPEN`, `0xA5`) requires clearing division-free integer calipers (`0 float`), stamping an `fsync` write-ahead witness tape (`SHA-256`), and closing an explicit external witness key (`W_ext`) at `Level 01`.
 
 ---
 
