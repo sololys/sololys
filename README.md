@@ -51,7 +51,7 @@ Published as cryptographically timestamped technical prior art (`ALL RIGHTS RESE
 
 | Repository | Substrates | Focus | Direct Entry |
 | :--- | :--- | :--- | :--- |
-| **[`carbon-bench`](https://github.com/sololys/carbon-bench)** | `C11 · C++17 · Rust · RTL · AVR · Py` | **46 standalone fracture tests:** integer overflows, sign flips, and timing traps caught and welded shut (`iCE40UP5K` STA & benchtop HIL) | [`Makefile`](https://github.com/sololys/carbon-bench/blob/main/Makefile) · [`Cell 46`](https://github.com/sololys/carbon-bench/tree/main/46_si2019_josephson_squid_meissner_c11_rust_rtl) |
+| **[`carbon-bench`](https://github.com/sololys/carbon-bench)** | `C11 · C++17 · Rust · RTL · AVR · Py` | **48 standalone fracture tests:** integer overflows, sign flips, and timing traps caught and welded shut (`iCE40UP5K` STA & benchtop HIL) | [`Makefile`](https://github.com/sololys/carbon-bench/blob/main/Makefile) · [`Cell 48 (Alphabet v0.4)`](https://github.com/sololys/carbon-bench/tree/main/48_alphabet_v04_score_block_c11_rust_rtl) |
 | **[`omega-gate-qnx`](https://github.com/sololys/omega-gate-qnx)** | `C11 · QNX 8.0 · SystemVerilog` | Fixed-priority `/dev/omega_gate` resource manager on **QNX Neutrino 8.0** (`x86_64` & `aarch64le`) with `CLOCK_MONOTONIC` deadlines | [`src/`](https://github.com/sololys/omega-gate-qnx/tree/main/src) · [`rtl/`](https://github.com/sololys/omega-gate-qnx/tree/main/rtl) |
 | **[`rosetta-omni-codex`](https://github.com/sololys/rosetta-omni-codex)** | `C11 · SystemVerilog · Python` | `OMNI v0.1` formal realization grammar, fail-closed typechecker, and 3-way `XOR == 0` sluices | [`src/`](https://github.com/sololys/rosetta-omni-codex/tree/main/src) · [`rtl/`](https://github.com/sololys/rosetta-omni-codex/tree/main/rtl) |
 | **[`KOSMOS`](https://github.com/sololys/KOSMOS)** | `C11 · SystemVerilog · Python` | 1950s mechanical-physics interlock kernel, symplectic 3D `(q, p)` surface-plate geometry, `fsync` `KTRN` WAL, `1,024`-channel `TRAP` shear-pins, and `384/384 XOR == 0` parity | [`CORE/`](https://github.com/sololys/KOSMOS/tree/main/CORE) · [`RTL/`](https://github.com/sololys/KOSMOS/tree/main/RTL) |
@@ -79,7 +79,7 @@ cd ky-rox-public-demonstrators
 python3 run_demo.py
 ```
 
-Run the 46-cell multi-substrate fracture suite (`gcc`, `g++`, `rustc`, `iverilog`, `yosys`, `nextpnr-ice40`, `python3`):
+Run the 48-cell multi-substrate fracture suite (`gcc`, `g++`, `rustc`, `iverilog`, `yosys`, `nextpnr-ice40`, `python3`):
 
 ```bash
 git clone https://github.com/sololys/carbon-bench.git
