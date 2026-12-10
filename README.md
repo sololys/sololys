@@ -41,23 +41,17 @@ This profile sits at `(0,0)` as the index across five separated public rooms, mo
 | **2 · Draft** | **[`epistemic-architectures-notes`](https://github.com/sololys/epistemic-architectures-notes)** | Working derivations, counterexamples, and test scripts in progress (`CC-BY-ND-4.0`) | [`notes/`](https://github.com/sololys/epistemic-architectures-notes/tree/main/notes) |
 | **3 · Rule** | **[`epistemic-architectures`](https://github.com/sololys/epistemic-architectures)** | Formal gate specifications, transition rules, and standalone verifiers | [`L1_LAW/`](https://github.com/sololys/epistemic-architectures/tree/main/L1_LAW) · [`L2_GATE/`](https://github.com/sololys/epistemic-architectures/tree/main/L2_GATE) |
 | **4 · Gate** | **[`ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators)** | Zero-dependency Python (`stdlib`) and synthesizable `205 B` SystemVerilog RTL gates | [`run_demo.py`](https://github.com/sololys/ky-rox-public-demonstrators/blob/main/run_demo.py) · [`L2_GATE/`](https://github.com/sololys/ky-rox-public-demonstrators/tree/main/L2_GATE) |
-| **5 · Seal** | **[`monolitt`](https://github.com/sololys/monolitt)** | Constellation map and `SHA-256` provenance seals across all 11 private Ring II vaults | [`verify_monolith_seals.py`](https://github.com/sololys/monolitt/blob/main/verify_monolith_seals.py) |
+| **5 · Seal** | **[`monolitt`](https://github.com/sololys/monolitt)** | Constellation map and `SHA-256` provenance seals across all 16 private Ring II vaults | [`verify_monolith_seals.py`](https://github.com/sololys/monolitt/blob/main/verify_monolith_seals.py) |
 
 ---
 
-## § II. Public Fixed-Point Silicon, RTOS & Kernel Rooms
-
-Published as cryptographically timestamped technical prior art (`ALL RIGHTS RESERVED` - local non-commercial execution of `make verify` permitted; zero commercial or patent grant):
+## § II. Public Five-Stack Game Room & Sealed Ring II Silicon Vaults
 
 | Repository | Substrates | Focus | Direct Entry |
 | :--- | :--- | :--- | :--- |
-| **[`carbon-bench`](https://github.com/sololys/carbon-bench)** | `C11 · C++17 · Rust · RTL · AVR · Py` | **48 standalone fracture tests:** integer overflows, sign flips, and timing traps caught and welded shut (`iCE40UP5K` STA & benchtop HIL) | [`Makefile`](https://github.com/sololys/carbon-bench/blob/main/Makefile) · [`Cell 48 (Alphabet v0.4)`](https://github.com/sololys/carbon-bench/tree/main/48_alphabet_v04_score_block_c11_rust_rtl) |
-| **[`omega-gate-qnx`](https://github.com/sololys/omega-gate-qnx)** | `C11 · QNX 8.0 · SystemVerilog` | Fixed-priority `/dev/omega_gate` & `/dev/alphabet_v04` resource managers on **QNX Neutrino 8.0** (`x86_64` & `aarch64le`) with `CLOCK_MONOTONIC` deadlines | [`src/`](https://github.com/sololys/omega-gate-qnx/tree/main/src) · [`/dev/alphabet_v04`](https://github.com/sololys/omega-gate-qnx/blob/main/src/alphabet_v04_gate_resmgr.c) · [`rtl/`](https://github.com/sololys/omega-gate-qnx/tree/main/rtl) |
-| **[`rosetta-omni-codex`](https://github.com/sololys/rosetta-omni-codex)** | `C11 · SystemVerilog · Python` | `OMNI v0.1` formal realization grammar, fail-closed typechecker, and 3-way `XOR == 0` sluices | [`src/`](https://github.com/sololys/rosetta-omni-codex/tree/main/src) · [`rtl/`](https://github.com/sololys/rosetta-omni-codex/tree/main/rtl) |
-| **[`KOSMOS`](https://github.com/sololys/KOSMOS)** | `C11 · SystemVerilog · Python` | 1950s mechanical-physics interlock kernel, symplectic 3D `(q, p)` surface-plate geometry, `fsync` `KTRN` WAL, `1,024`-channel `TRAP` shear-pins, and `384/384 XOR == 0` parity | [`CORE/`](https://github.com/sololys/KOSMOS/tree/main/CORE) · [`RTL/`](https://github.com/sololys/KOSMOS/tree/main/RTL) |
 | **[`flap-plopp`](https://github.com/sololys/flap-plopp)** | `Godot 4.3 · Rust · C11 · RTL` | Procedural fjord platformer (*GitHub Game Off 2026*) backed by a 5-stack `0 float` consequence gate (`MIT` + `NOTICE`) | [`Makefile`](https://github.com/sololys/flap-plopp/blob/main/Makefile) · [`rtl/`](https://github.com/sololys/flap-plopp/tree/main/rtl) |
 
-> **Private Ring II Industrial & Research Vaults:** Domain-specific actuation, catalytic, electrochemical, and routing vaults (`MONOLITH I` to `XI`) are held strictly private (`ALL RIGHTS RESERVED`) and anchored publicly via `SHA-256` commit witnesses and Merkle root in **[`monolitt`](https://github.com/sololys/monolitt)**.
+> **Private Ring II Silicon, RTOS, Kernel & Industrial Vaults (`16/16` Sealed):** Multi-substrate fracture tests (`carbon-bench`), QNX Neutrino 8.0 consequence resource managers (`omega-gate-qnx`, DOI [`10.5281/zenodo.24442556`](https://doi.org/10.5281/zenodo.24442556)), `OMNI v0.1` silicon sluices (`rosetta-omni-codex`, DOI [`10.5281/zenodo.24032490`](https://doi.org/10.5281/zenodo.24032490)), symplectic 3D surface-plate & `KTRN` WAL kernels (`KOSMOS`), the realization-grammar corpus (`realiseringsgrammatikk-artifact-family`), and domain actuation vaults (`MONOLITH I` to `XVI`) are held strictly private (`ALL RIGHTS RESERVED`) and anchored publicly via `SHA-256` commit witnesses and Master Merkle Root in **[`monolitt`](https://github.com/sololys/monolitt)**.
 
 ---
 
@@ -79,19 +73,19 @@ cd ky-rox-public-demonstrators
 python3 run_demo.py
 ```
 
-Run the 48-cell multi-substrate fracture suite (`gcc`, `g++`, `rustc`, `iverilog`, `yosys`, `nextpnr-ice40`, `python3`):
+Verify the formal transition rules and `L1/L2` boundary suite (`Python 3.10+`):
 
 ```bash
-git clone https://github.com/sololys/carbon-bench.git
-cd carbon-bench
-make verify-all
+git clone https://github.com/sololys/epistemic-architectures.git
+cd epistemic-architectures
+make verify
 ```
 
-Or run the 1950s mechanical-physics & 384-vector silicon-parity suite (`gcc`, `iverilog`, `yosys`, `python3`):
+Or audit all 16 Ring II `SHA-256` seals and the Master Merkle Root (`Python 3.10+`):
 
 ```bash
-git clone https://github.com/sololys/KOSMOS.git
-cd KOSMOS
+git clone https://github.com/sololys/monolitt.git
+cd monolitt
 make verify
 ```
 
