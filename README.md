@@ -46,10 +46,11 @@ This profile sits at `(0,0)` as the index across six separated public rooms, ope
 
 ---
 
-## § II. Public Five-Stack Game Room & Sealed Ring II Silicon Vaults
+## § II. Formal Proof & Five-Stack Demonstrator Rooms
 
 | Repository | Substrates | Focus | Direct Entry |
 | :--- | :--- | :--- | :--- |
+| **[`borsuk-projector-separation`](https://github.com/sololys/borsuk-projector-separation)** | `Lean 4.37.1 · ISO C11 · Python` | Zero-float separation of rank-one sign erasure, equilibrium self-stress (`dim ker R^T = 9`), and chromatic bounds across `5D`, `8D`, and `9D` ([DOI `10.5281/zenodo.25427606`](https://doi.org/10.5281/zenodo.25427606), `CC-BY-4.0`) | [`BorsukProjectorSeparation.lean`](https://github.com/sololys/borsuk-projector-separation/blob/main/BorsukProjectorSeparation.lean) · [`verify_peres_ladder.c`](https://github.com/sololys/borsuk-projector-separation/blob/main/verify_peres_ladder.c) |
 | **[`flap-plopp`](https://github.com/sololys/flap-plopp)** | `Godot 4.3 · Rust · C11 · RTL` | Procedural fjord platformer (*GitHub Game Off 2026*) backed by a 5-stack `0 float` consequence gate (`MIT` + `NOTICE`) | [`Makefile`](https://github.com/sololys/flap-plopp/blob/main/Makefile) · [`rtl/`](https://github.com/sololys/flap-plopp/tree/main/rtl) |
 
 > **Private Ring II Silicon, RTOS, Kernel & Industrial Vaults (`16/16` Sealed):** Multi-substrate fracture tests (`carbon-bench`), QNX Neutrino 8.0 consequence resource managers (`omega-gate-qnx`, DOI [`10.5281/zenodo.24442556`](https://doi.org/10.5281/zenodo.24442556)), `OMNI v0.1` silicon sluices (`rosetta-omni-codex`, DOI [`10.5281/zenodo.24032490`](https://doi.org/10.5281/zenodo.24032490)), symplectic 3D surface-plate & `KTRN` WAL kernels (`KOSMOS`), the realization-grammar corpus (`realiseringsgrammatikk-artifact-family`), and domain actuation vaults (`MONOLITH I` to `XVI`) are held strictly private (`ALL RIGHTS RESERVED`) and anchored publicly via `SHA-256` commit witnesses and Master Merkle Root in **[`monolitt`](https://github.com/sololys/monolitt)**.
