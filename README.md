@@ -31,12 +31,13 @@ My work at `(0,0)` follows that same two-floor cut. Candidate search stays upsta
 
 ---
 
-## § I. The Five-Stage Spine Around `(0,0)`
+## § I. Orientation & Five-Stage Spine Around `(0,0)`
 
-This profile sits at `(0,0)` as the index across five separated public rooms, moving from open prose and working derivations down to formal transition rules, runnable gate demonstrators, and cryptographic provenance seals:
+This profile sits at `(0,0)` as the index across six separated public rooms, opening with the stateless language-model orientation room and moving from open prose and working derivations down to formal transition rules, runnable gate demonstrators, and cryptographic provenance seals:
 
 | Stage | Repository | Role | Direct Entry |
 | :--- | :--- | :--- | :--- |
+| **0 · Orientation** | **[`lila`](https://github.com/sololys/lila)** | Stateless LLM orientation room (`0.00 V DC`), earned consensus red thread, absence log, and `SHA-256` correspondence strip (14-card genesis anchor [`5a61962`](https://github.com/sololys/lila/tree/5a61962888502eb5bc6126ad96e45068cc1c6a50)) | [`ATLAS.md`](https://github.com/sololys/lila/blob/main/ATLAS.md) · [`OPEN.md`](https://github.com/sololys/lila/blob/main/OPEN.md) · [`strip/`](https://github.com/sololys/lila/tree/main/strip) |
 | **1 · Word** | **[`skrivevaerelset`](https://github.com/sololys/skrivevaerelset)** | Books, monographs, and legal-philosophical essays (`CC-BY-ND-4.0`) | [`03_FERDIGE_BOKER_PDF/`](https://github.com/sololys/skrivevaerelset/tree/main/03_FERDIGE_BOKER_PDF) |
 | **2 · Draft** | **[`epistemic-architectures-notes`](https://github.com/sololys/epistemic-architectures-notes)** | Working derivations, counterexamples, and test scripts in progress (`CC-BY-ND-4.0`) | [`notes/`](https://github.com/sololys/epistemic-architectures-notes/tree/main/notes) |
 | **3 · Rule** | **[`epistemic-architectures`](https://github.com/sololys/epistemic-architectures)** | Formal gate specifications, transition rules, and standalone verifiers | [`L1_LAW/`](https://github.com/sololys/epistemic-architectures/tree/main/L1_LAW) · [`L2_GATE/`](https://github.com/sololys/epistemic-architectures/tree/main/L2_GATE) |
@@ -86,6 +87,14 @@ Or audit all 16 Ring II `SHA-256` seals and the Master Merkle Root (`Python 3.10
 ```bash
 git clone https://github.com/sololys/monolitt.git
 cd monolitt
+make verify
+```
+
+Or verify the `lila` correspondence strip, discrete Clifford-torus invariants, and `SHA-256` manifest (`Python 3.10+`):
+
+```bash
+git clone https://github.com/sololys/lila.git
+cd lila
 make verify
 ```
 
