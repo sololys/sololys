@@ -39,7 +39,7 @@ I build zero-float integer proofs and consequence interlocks (`0 float`, `0 div`
 
 ## § I. Why Geometry Sets the Switch
 
-Every repository here grows from one geometric fracture. On the unit sphere $S^{m-1}$, opposite directions obey the antipodal flip $n \leftrightarrow -n$. Lifting rays into traceless rank-one projectors $Q(n) = n n^\top - I_m / m$ ($\operatorname{tr} Q = 0$, rendered without division on $\mathbb{Z}^m$ as $\widehat{Q}(u) = m u u^\top - \lVert u \rVert^2 I_m$) maps $\mathbb{R}^m$ along the quadratic ladder $d(m) = \frac{m(m+1)}{2} - 1 \in \{2, 5, 9, 14\}$ while collapsing antipodes two-to-one ($Q(-n) = Q(n)$).
+Every repository here grows from one geometric fracture. On the unit sphere $S^{m-1}$, opposite directions obey the antipodal flip $n \leftrightarrow -n$. Lifting rays into traceless rank-one projectors $Q(n) = n n^\top - I_m / m$ ($\mathrm{tr}\,Q = 0$, rendered without division on $\mathbb{Z}^m$ as $\widehat{Q}(u) = m u u^\top - \Vert u \Vert^2 I_m$) maps $\mathbb{R}^m$ along the quadratic ladder $d(m) = \frac{m(m+1)}{2} - 1 \in \{2, 5, 9, 14\}$ while collapsing antipodes two-to-one ($Q(-n) = Q(n)$).
 
 Because a single projected frame erases orientation and collapses history (`63:1` on a six-tick return), `HOLD` (`0.00 V DC`) never opens on a snapshot or elapsed clock alone. Inside the horizontal candidate slate, trials remain reversible ($J(q, p) = (q, -p)$, $\det = +1$) and carry zero authority to close a relay. Crossing the vertical boundary $\partial M$ to `OPEN` (`0xA5`, `5.00 V DC`) requires a backward-causal stepped strip (`3+` monotonic ticks), division-free integer bounds in $\mathbb{Z}^n$, an `fsync` `SHA-256` hash chain, and an independent witness key ($W_{\text{ext}}$) beside the human operator at `Level 01`.
 
